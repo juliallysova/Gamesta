@@ -1,0 +1,86 @@
+.agency_main{
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;   
+    margin-bottom: 200px;   
+    position: relative;
+    margin-top: 700px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.agency_line-left {
+    position: absolute;
+    left: 10px;
+    top: 250px;
+}
+
+.agency_line-right {
+    position: absolute;
+    right: 10px;
+    top: 250px;
+}
+
+.agency_mainimage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.agency_header {
+    position: absolute;
+    top: -30px;
+    left: 350px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.agency_header-content{    
+    position: relative; 
+    color: white;
+    max-width: 600px; 
+    margin-top: 20px; 
+}
+
+.agency_header-text {
+    font-size: 16px;
+}
+
+.agency_header-name{
+    font-size: 24px;
+    margin-bottom: 37px;
+}
+
+.agency_leftblock {
+    position: absolute;
+    left: 200px;
+    bottom:30px;
+}
+
+.agency_rightblock {
+    position: absolute;
+    right: 200px;
+    top: -50px;
+}
+
+.agency_btn {
+    /* position: absolute; */
+    width: 200px;
+    height: 56px;
+    background: linear-gradient(90deg, #06c5c1,#009fea);
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 70px;
+}

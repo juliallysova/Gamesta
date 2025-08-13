@@ -1,0 +1,82 @@
+.applications_main{
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;   
+    margin: 200px 0px; 
+}
+
+.container {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+}
+
+.applications_btn {
+    position: absolute;
+    right: 700px;
+    top: 300px;
+    width: 270px;
+    height: 56px;
+    background: linear-gradient(90deg, #06c5c1,#009fea);
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.applications_header {
+    position: absolute;
+    left: 200px;
+}
+
+.applications_header h2 {
+    text-align: right;
+    font-size: 96px;
+}
+
+.earntobuy-img {
+    position: absolute;
+    right: 300px;
+    top: 100px;
+}
+
+.gpad-img {
+    position: absolute;
+    top:400px;
+    left: 250px;
+}
+
+.trading-img {
+    position: absolute;
+    top:600px;
+    left: 150px;
+}
+
+.gamedevelop-img {
+    position: absolute;
+    top:470px;
+    left: 450px;
+}
+
+.gavatar-img {
+    position: absolute;
+    right: 400px;
+    top: 400px;
+}
+
+.gamestaapi-img {
+    position: absolute;
+    right: 300px;
+    top: 600px;
+}
+
+.loantobuy-img {
+    position: absolute;
+    right: 150px;
+    top: 350px;
+}
+

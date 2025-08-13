@@ -1,0 +1,35 @@
+.games_main{
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;   
+    position: relative;
+}
+
+.container {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    
+}
+
+.games_head {
+    margin-left: 40px;
+}
+
+.games_head p { 
+    font-size: 20px;
+    color: #263a41;
+    font-weight: 600;
+}
+
+.games_content {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}

@@ -1,0 +1,55 @@
+.team_main {
+    background: linear-gradient(#F5F9FA,#FFFFFF);
+    clip-path: polygon(0 0, 100% 10%, 100% 100%, 0 100%);
+    padding-top:100px ;
+}
+
+.team_container {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.team_header{
+    font-size: 72px;
+    color: #38484e;
+    margin-bottom: 50px;
+    text-align: right;
+}
+
+.team_items {
+    padding: 25px 30px;
+    column-count: 3;
+    column-gap: 40px;
+}
+
+.team_item {
+    width: 302px;
+    height: 435px;
+    display: inline-block;
+    margin-bottom: 40px;
+}
+
+.sanjay {
+    margin-top: 100px;
+}
+
+.team_item img {
+    width: 150px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.item_name{
+    font-size: 24px;
+    color: #67caf4;
+}
+
+.item_profession {
+    font-size: 14px;
+    color: #9BA1A4;
+}
+
+.item_info {
+    color: #38484E;
+    font-size: 12px;
+}

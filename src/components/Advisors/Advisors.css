@@ -1,0 +1,50 @@
+.advisors_main {
+    padding: 40px 20px;
+}
+
+.advisors_main::after {
+    content: url('../../assets//advisors/line.svg');
+}
+
+.advisors_container {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.advisors_header{
+    font-size: 36px;
+    color: #273A41;
+    margin-bottom: 46px;
+    text-align: left;
+}
+
+.advisors_items {
+    display: flex;
+}
+
+.advisors_item {
+    width: 370px;
+    height: 435px;
+    margin-right: 56px;
+}
+
+.advisors_item img {
+    width: 150px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.item_name{
+    font-size: 24px;
+    color: #67caf4;
+}
+
+.item_profession {
+    font-size: 14px;
+    color: #9BA1A4;
+}
+
+.item_info {
+    color: #38484E;
+    font-size: 12px;
+}
